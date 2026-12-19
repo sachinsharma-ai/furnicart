@@ -2,7 +2,7 @@
 
 A fully working e-commerce platform for browsing, comparing, and purchasing furniture online.
 
-**Live demo:** https://muse.ai/s/furnicart-xsxh6txzxxxhqxlxm8/dOZWU3yG1V3h6vAi4jEZ-1Gt9qqNLknOJi2necNE3E0
+**Live demo:** https://sachinsharma-ai.github.io/furnicart/
 
 ## Features
 - 15-product catalog with search, category/price/rating filters and sorting
@@ -18,5 +18,5 @@ Open `index.html` in any modern browser. No build step or dependencies.
 
 ## Author
 Sachin Sharma — B.Tech CSE, Jaipur National University (Class of 2028)
-Portfolio: https://muse.ai/s/sachin-sharma-portfolio-xkt6txzxcxgrxkxkxm/J7giHB-o4d7OAMGW0TwOIF90z3LX19EKsQuQ8opmVes
+Portfolio: https://sachinsharma-ai.github.io/
 GitHub: https://github.com/sachinsharma-ai
